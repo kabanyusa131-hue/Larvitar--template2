@@ -1,0 +1,192 @@
+server:
+  name: "Larvitar Fanclub"
+  version: "1.0"
+  description: "A Pokémon community for nuzlockes, shiny hunts, competitive battling, fan games and art."
+  releaseNotes: "Initial layout"
+
+categories:
+  - name: "📜 THE HATCHERY"
+    type: "category"
+    channels:
+      - name: "✅・verify"
+        type: "text"
+        topic: "Verify here to enter the server."
+        nsfw: false
+      - name: "👋・welcome"
+        type: "text"
+        topic: "Welcome to Larvitar Fanclub! Start with the rules and get-roles."
+        nsfw: false
+      - name: "📖・rules-and-info"
+        type: "text"
+        topic: "Rules and the role ladder. Read before you post."
+        nsfw: false
+      - name: "📢・announcements"
+        type: "text"
+        topic: "Official server news. Staff post only."
+        nsfw: false
+      - name: "🎭・get-roles"
+        type: "text"
+        topic: "Pick your interests and ping roles."
+        nsfw: false
+      - name: "💡・suggestions"
+        type: "text"
+        topic: "One idea per post. Say what problem it fixes."
+        nsfw: false
+      - name: "📘・server-guide"
+        type: "text"
+        topic: "What every channel is for."
+        nsfw: false
+
+  - name: "🥚 THE NEST"
+    type: "category"
+    channels:
+      - name: "💬・general"
+        type: "text"
+        topic: "Pokémon chat. Keep it on topic and friendly."
+        nsfw: false
+      - name: "👋・introductions"
+        type: "text"
+        topic: "Say hi: favorite Pokémon, what you play, what you're working on."
+        nsfw: false
+      - name: "🖼️・media"
+        type: "text"
+        topic: "Pokémon screenshots, clips and pics. Pupitar and up."
+        nsfw: false
+      - name: "📰・pokemon-news"
+        type: "text"
+        topic: "News, leaks and Direct recaps. Link sources and spoiler-tag leaks."
+        nsfw: false
+      - name: "📊・polls"
+        type: "text"
+        topic: "Community polls and votes."
+        nsfw: false
+      - name: "🎉・events"
+        type: "text"
+        topic: "Giveaways and community events."
+        nsfw: false
+
+  - name: "🎒 THE TRAINING GROUNDS"
+    type: "category"
+    channels:
+      - name: "🌟・shiny-brag"
+        type: "text"
+        topic: "Show off your shinies. Include the game and hunt method."
+        nsfw: false
+
+  - name: "🛠️ THE WORKSHOP"
+    type: "category"
+    channels:
+      - name: "🎨・art"
+        type: "text"
+        topic: "Pokémon art in any style. Credit artists."
+        nsfw: false
+      - name: "🧬・fakemon"
+        type: "text"
+        topic: "Original Pokémon designs. Include name, type and a short idea."
+        nsfw: false
+
+  - name: "🏆 THE ARENA"
+    type: "category"
+    channels:
+      - name: "📣・meta-updates"
+        type: "text"
+        topic: "Nerfs, buffs and regulation changes. Staff post only."
+        nsfw: false
+      - name: "📜・regulations"
+        type: "text"
+        topic: "Current rules for every format. Check the date."
+        nsfw: false
+      - name: "⚔️・comp-general"
+        type: "text"
+        topic: "Meta, matchups and strategy talk."
+        nsfw: false
+      - name: "🥊・champions-battles"
+        type: "text"
+        topic: "Find a Champions opponent. Post your format and time."
+        nsfw: false
+      - name: "🥊・showdown-battles"
+        type: "text"
+        topic: "Find a Showdown opponent. Include your username and format."
+        nsfw: false
+      - name: "🎬・replays"
+        type: "text"
+        topic: "Post your replays with the format and result."
+        nsfw: false
+      - name: "🏟️・tournaments"
+        type: "text"
+        topic: "Weekly tournament signups and results."
+        nsfw: false
+      - name: "🏅・league"
+        type: "text"
+        topic: "Gym leaders, Elite Four and challenges."
+        nsfw: false
+      - name: "👑・hall-of-fame"
+        type: "text"
+        topic: "Past champions."
+        nsfw: false
+
+  - name: "🤖 BOTS AND TRADING"
+    type: "category"
+    channels:
+      - name: "🥚・poketwo"
+        type: "text"
+        topic: "Wild spawns. Catch here with p!catch."
+        nsfw: false
+      - name: "⌨️・bot-commands"
+        type: "text"
+        topic: "Bot commands go here."
+        nsfw: false
+      - name: "🔁・trade-requests"
+        type: "text"
+        topic: "Post what you want and what you offer."
+        nsfw: false
+      - name: "🤝・raid-requests"
+        type: "text"
+        topic: "Find raid partners."
+        nsfw: false
+      - name: "🃏・tcg"
+        type: "text"
+        topic: "Pokémon card pulls, decks and trades."
+        nsfw: false
+      - name: "⬆️・bump"
+        type: "text"
+        topic: "Bump the server. Bumps only."
+        nsfw: false
+
+  - name: "🔊 VOICE"
+    type: "category"
+    channels:
+      - name: "🔇・no-mic"
+        type: "text"
+        topic: "Text chat for people in voice without a mic."
+        nsfw: false
+      - name: "General"
+        type: "voice"
+      - name: "Gaming"
+        type: "voice"
+      - name: "Art"
+        type: "voice"
+      - name: "Battle Room"
+        type: "voice"
+      - name: "Stream"
+        type: "voice"
+
+  - name: "🛡️ STAFF"
+    type: "category"
+    channels:
+      - name: "💬・mod-chat"
+        type: "text"
+        topic: "Staff chat."
+        nsfw: false
+      - name: "📥・pending-applications"
+        type: "text"
+        topic: "Pending applications."
+        nsfw: false
+      - name: "🗒️・modlog"
+        type: "text"
+        topic: "Moderation log."
+        nsfw: false
+      - name: "🧾・logs"
+        type: "text"
+        topic: "Server logs."
+        nsfw: false
